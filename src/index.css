@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg-body: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-input: #f8fafc;
+  --bg-input-focus: #fff;
+  --bg-muted: #f8fafc;
+  --bg-discard: #f1f5f9;
+  --bg-discard-hover: #e2e8f0;
+  --bg-bar: #f1f5f9;
+  --bg-txn: #fafbfc;
+  --bg-txn-edit: #faf5ff;
+  --bg-edit-btn: #eff6ff;
+  --bg-edit-btn-hover: #dbeafe;
+  --bg-delete-btn: #fef2f2;
+  --bg-delete-btn-hover: #fee2e2;
+  --text-primary: #0f172a;
+  --text-body: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --text-discard: #64748b;
+  --text-discard-hover: #475569;
+  --text-cat: #475569;
+  --border: #e2e8f0;
+  --placeholder: #cbd5e1;
+  --toggle-bg: #f8fafc;
+  --toggle-border: #e2e8f0;
+  --analysis-bg: #0f172a;
+  --analysis-hover: #1e293b;
+  --analysis-active: #334155;
+}
+
+[data-theme="dark"] {
+  --bg-body: #0f172a;
+  --bg-card: #1e293b;
+  --bg-input: #334155;
+  --bg-input-focus: #3b4963;
+  --bg-muted: #334155;
+  --bg-discard: #334155;
+  --bg-discard-hover: #475569;
+  --bg-bar: #334155;
+  --bg-txn: #1e293b;
+  --bg-txn-edit: #2d2145;
+  --bg-edit-btn: #1e3a5f;
+  --bg-edit-btn-hover: #1e4d8c;
+  --bg-delete-btn: #3b1c1c;
+  --bg-delete-btn-hover: #5c2626;
+  --text-primary: #f1f5f9;
+  --text-body: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-discard: #94a3b8;
+  --text-discard-hover: #cbd5e1;
+  --text-cat: #cbd5e1;
+  --border: #334155;
+  --placeholder: #64748b;
+  --toggle-bg: #334155;
+  --toggle-border: #475569;
+  --analysis-bg: #6366f1;
+  --analysis-hover: #4f46e5;
+  --analysis-active: #4338ca;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: var(--bg-body);
+  color: var(--text-body);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  padding: 32px 20px 60px;
+}
